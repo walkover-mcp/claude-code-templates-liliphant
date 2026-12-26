@@ -27216,7 +27216,7 @@
       },
       "serverCard": {
         "url": "https://mcp.aitmpl.com/mcp/server-card",
-        "checkedAt": "2026-12-25T09:53:06Z",
+        "checkedAt": "2026-12-26T09:25:32Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
@@ -28007,7 +28007,7 @@
       },
       "serverCard": {
         "url": "https://mcp.gitranks.com/mcp/server-card",
-        "checkedAt": "2026-12-25T09:53:06Z",
+        "checkedAt": "2026-12-26T09:25:32Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
@@ -28156,7 +28156,7 @@
       },
       "serverCard": {
         "url": "https://huggingface.co/mcp/server-card",
-        "checkedAt": "2026-12-25T09:53:06Z",
+        "checkedAt": "2026-12-26T09:25:32Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
@@ -29763,7 +29763,7 @@
       },
       "serverCard": {
         "url": "https://tday.com/api/mcp/server-card",
-        "checkedAt": "2026-12-25T09:53:06Z",
+        "checkedAt": "2026-12-26T09:25:32Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
@@ -30112,7 +30112,7 @@
       },
       "serverCard": {
         "url": "https://agentvalley.dev/mcp/server-card",
-        "checkedAt": "2026-12-25T09:53:06Z",
+        "checkedAt": "2026-12-26T09:25:32Z",
         "valid": false,
         "errors": [
           "/ '$schema' is a required property",
@@ -30195,7 +30195,7 @@
       },
       "serverCard": {
         "url": "https://mcp.alphai.io/mcp/server-card",
-        "checkedAt": "2026-12-25T09:53:06Z",
+        "checkedAt": "2026-12-26T09:25:32Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
@@ -30633,7 +30633,7 @@
       },
       "serverCard": {
         "url": "https://mcp.openany.si/server-card",
-        "checkedAt": "2026-12-25T09:53:06Z",
+        "checkedAt": "2026-12-26T09:25:32Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
@@ -30828,7 +30828,7 @@
       },
       "serverCard": {
         "url": "https://mcp.bulkpublish.com/mcp/server-card",
-        "checkedAt": "2026-12-25T09:53:06Z",
+        "checkedAt": "2026-12-26T09:25:32Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
@@ -30959,12 +30959,12 @@
       },
       "serverCard": {
         "url": "https://api.databuddy.cc/v1/mcp/server-card",
-        "checkedAt": "2026-12-25T09:53:06Z",
+        "checkedAt": "2026-12-26T09:25:32Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
         "name": "cc.databuddy/databuddy",
-        "version": "02cbc16",
+        "version": "2babf4e",
         "title": "Databuddy",
         "websiteUrl": "https://www.databuddy.cc",
         "repository": null,
@@ -31441,7 +31441,7 @@
       },
       "serverCard": {
         "url": "https://mcp.pageree.com/server-card",
-        "checkedAt": "2026-12-25T09:53:06Z",
+        "checkedAt": "2026-12-26T09:25:32Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
@@ -31600,7 +31600,7 @@
       },
       "serverCard": {
         "url": "https://saascity.io/api/mcp/server-card",
-        "checkedAt": "2026-12-25T09:53:06Z",
+        "checkedAt": "2026-12-26T09:25:32Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
@@ -31652,7 +31652,7 @@
       },
       "serverCard": {
         "url": "https://seoaeogeo.app/mcp/server-card",
-        "checkedAt": "2026-12-25T09:53:06Z",
+        "checkedAt": "2026-12-26T09:25:32Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
@@ -31856,7 +31856,7 @@
       },
       "serverCard": {
         "url": "https://callforme.tel/mcp/server-card",
-        "checkedAt": "2026-12-25T09:53:06Z",
+        "checkedAt": "2026-12-26T09:25:32Z",
         "valid": false,
         "errors": [
           "/ '$schema' is a required property",
@@ -32235,7 +32235,7 @@
       },
       "serverCard": {
         "url": "https://www.taskade.com/mcp/server-card",
-        "checkedAt": "2026-12-25T09:53:06Z",
+        "checkedAt": "2026-12-26T09:25:32Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
@@ -32347,7 +32347,7 @@
       },
       "serverCard": {
         "url": "https://zambo.dev/mcp/server-card",
-        "checkedAt": "2026-12-25T09:53:06Z",
+        "checkedAt": "2026-12-26T09:25:32Z",
         "valid": false,
         "errors": [
           "/$schema 'https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json' does not match '^https://static\\\\.modelcontextprotocol\\\\.io/schemas/v1/server-card\\\\.schema\\\\.json$'",
@@ -32551,7 +32551,7 @@
       },
       "serverCard": {
         "url": "https://worldmonitor.app/mcp/server-card",
-        "checkedAt": "2026-12-25T09:53:06Z",
+        "checkedAt": "2026-12-26T09:25:32Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
@@ -32597,7 +32597,7 @@
       },
       "serverCard": {
         "url": "https://cheapcarent.com/mcp/server-card",
-        "checkedAt": "2026-12-25T09:53:06Z",
+        "checkedAt": "2026-12-26T09:25:32Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
@@ -32643,7 +32643,7 @@
       },
       "serverCard": {
         "url": "https://govisit.ai/mcp/server-card",
-        "checkedAt": "2026-12-25T09:53:06Z",
+        "checkedAt": "2026-12-26T09:25:32Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
@@ -155652,6 +155652,56 @@
         "hash": "95a3b837a468cca0",
         "version": "2.12.0",
         "scannedAt": "2026-11-25T14:45:26Z"
+      }
+    },
+    {
+      "name": "red-first-review",
+      "path": "quality-gates/red-first-review",
+      "category": "quality-gates",
+      "type": "plugin",
+      "description": "Review a pull request by measuring which of its guards its own test suite actually catches: neutralise each guard one at a time, rerun the suite, report every survivor with a paste-ready test that is proven red for the right reason. Instructions only, no scripts.",
+      "author": "Anton Dziatkovskii",
+      "repo": "https://github.com/tonydzi/agent-plugins",
+      "version": "0.1.0",
+      "license": "MIT",
+      "keywords": [
+        "code-review",
+        "mutation-testing",
+        "pull-request",
+        "regression-test",
+        "test-quality"
+      ],
+      "installCommand": "npx claude-code-templates@latest --plugin quality-gates/red-first-review",
+      "downloads": 0,
+      "references": [
+        ".claude-plugin/plugin.json",
+        "LICENSE.md",
+        "plugin.json",
+        "skills/red-first-review/SKILL.md"
+      ],
+      "contains": {
+        "skills": [
+          "red-first-review"
+        ]
+      },
+      "source": {
+        "repo": "tonydzi/agent-plugins",
+        "path": "plugins/red-first-review",
+        "commit": "16eb6879955ee414ebdda83b8a8bb55b011b2451",
+        "license": "MIT",
+        "url": "https://github.com/tonydzi/agent-plugins/tree/16eb6879955ee414ebdda83b8a8bb55b011b2451/plugins/red-first-review"
+      },
+      "skillspector": {
+        "score": 0,
+        "severity": "LOW",
+        "recommendation": "SAFE",
+        "issueCount": 0,
+        "analysis": "complete",
+        "findings": [],
+        "categories": {},
+        "hash": "7bf8398caf292307",
+        "version": "2.12.0",
+        "scannedAt": "2026-12-26T09:24:26Z"
       }
     },
     {

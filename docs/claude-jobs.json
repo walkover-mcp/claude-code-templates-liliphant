@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T09:25:23.482419+00:00",
+  "lastUpdated": "2026-12-27T09:49:20.827523+00:00",
   "totalJobs": 1389,
   "sources": [
     "Anthropic",
@@ -963,19 +963,19 @@
       "companyIcon": "https://fivetran.com/favicon.ico"
     },
     {
-      "id": "gr-fivetran-8017186003",
+      "id": "gr-fivetran-7980977003",
       "company": "Fivetran",
       "position": "Senior Software Engineer, Orchestration",
-      "location": "Austin, Texas, United States, AMER",
+      "location": "Ontario, Canada",
       "locations": [
-        "Austin, Texas, United States, AMER"
+        "Ontario, Canada"
       ],
       "remote": false,
       "salary": "",
       "description": "From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. We’re proud that more...",
-      "applyUrl": "https://www.fivetran.com/careers/job?gh_jid=8017186003",
+      "applyUrl": "https://www.fivetran.com/careers/job?gh_jid=7980977003",
       "source": "Greenhouse",
-      "sourceUrl": "https://www.fivetran.com/careers/job?gh_jid=8017186003",
+      "sourceUrl": "https://www.fivetran.com/careers/job?gh_jid=7980977003",
       "postedAt": "2026-12-23T17:54:05-05:00",
       "tags": [
         "Claude Code",
@@ -992,19 +992,19 @@
       "companyIcon": "https://fivetran.com/favicon.ico"
     },
     {
-      "id": "gr-fivetran-8211530003",
+      "id": "gr-fivetran-8224089003",
       "company": "Fivetran",
       "position": "Staff Product Operations Manager",
-      "location": "Oakland, California, United States, AMER",
+      "location": "Denver, Colorado, United States, AMER",
       "locations": [
-        "Oakland, California, United States, AMER"
+        "Denver, Colorado, United States, AMER"
       ],
       "remote": false,
       "salary": "",
       "description": "From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. We’re proud that more...",
-      "applyUrl": "https://www.fivetran.com/careers/job?gh_jid=8211530003",
+      "applyUrl": "https://www.fivetran.com/careers/job?gh_jid=8224089003",
       "source": "Greenhouse",
-      "sourceUrl": "https://www.fivetran.com/careers/job?gh_jid=8211530003",
+      "sourceUrl": "https://www.fivetran.com/careers/job?gh_jid=8224089003",
       "postedAt": "2026-12-23T17:54:05-05:00",
       "tags": [
         "Claude Code",
@@ -2583,19 +2583,19 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-zetaglobal-6281761004",
+      "id": "gr-zetaglobal-6290563004",
       "company": "Zeta Global",
       "position": "Senior Frontend Engineer",
-      "location": "San Francisco, CA",
+      "location": "Remote - United States",
       "locations": [
-        "San Francisco, CA"
+        "Remote - United States"
       ],
-      "remote": false,
+      "remote": true,
       "salary": "$170,000 - $190,000,",
       "description": "WHO WE ARE Zeta Global (NYSE: ZETA) is the AI-Powered Marketing Cloud that leverages advanced artificial intelligence (AI) and trillions of consumer signals to make it easier for marketers to acquire, grow, and retain customers more efficiently. Through the Zeta Marketing Platform (ZMP), our vision...",
-      "applyUrl": "https://job-boards.greenhouse.io/zetaglobal/jobs/6281761004",
+      "applyUrl": "https://job-boards.greenhouse.io/zetaglobal/jobs/6290563004",
       "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/zetaglobal/jobs/6281761004",
+      "sourceUrl": "https://job-boards.greenhouse.io/zetaglobal/jobs/6290563004",
       "postedAt": "2026-12-22T12:06:54-05:00",
       "tags": [
         "Claude Code",
@@ -2611,19 +2611,19 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-zetaglobal-6290616004",
+      "id": "gr-zetaglobal-6281753004",
       "company": "Zeta Global",
       "position": "Senior Full Stack Engineer",
-      "location": "Remote - United States",
+      "location": "San Francisco, CA",
       "locations": [
-        "Remote - United States"
+        "San Francisco, CA"
       ],
-      "remote": true,
+      "remote": false,
       "salary": "$170,000 - $190,000,",
       "description": "WHO WE ARE Zeta Global (NYSE: ZETA) is the AI-Powered Marketing Cloud that leverages advanced artificial intelligence (AI) and trillions of consumer signals to make it easier for marketers to acquire, grow, and retain customers more efficiently. Through the Zeta Marketing Platform (ZMP), our vision...",
-      "applyUrl": "https://job-boards.greenhouse.io/zetaglobal/jobs/6290616004",
+      "applyUrl": "https://job-boards.greenhouse.io/zetaglobal/jobs/6281753004",
       "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/zetaglobal/jobs/6290616004",
+      "sourceUrl": "https://job-boards.greenhouse.io/zetaglobal/jobs/6281753004",
       "postedAt": "2026-12-22T12:06:49-05:00",
       "tags": [
         "Claude Code",
@@ -3043,26 +3043,28 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-mongodb-8401912",
+      "id": "gr-mongodb-8404811",
       "company": "MongoDB",
       "position": "Senior Solutions Architect - Application Modernisation",
-      "location": "Cork, Ireland · Dublin · London",
+      "location": "Brazil · Mexico · Mexico City",
       "locations": [
-        "Cork, Ireland",
-        "Dublin",
-        "London"
+        "Brazil",
+        "Mexico",
+        "Mexico City"
       ],
       "remote": false,
       "salary": "",
-      "description": "MongoDB's Application Modernization Platform (AMP) team aims to grow the adoption of MongoDB by accelerating the rate at which legacy applications built on RDBMS can be modernized to MongoDB. The AMP team uses modernization methodologies defined as agentic playbooks and skills for AI Coding...",
-      "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8401912",
+      "description": "AMP Solutions Architect MongoDB’s mission is to empower innovators to create, transform, and disrupt industries by unleashing the power of software and data. We enable organizations of all sizes to easily build, scale, and run modern applications by helping them modernize legacy workloads, embrace...",
+      "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8404811",
       "source": "Greenhouse",
-      "sourceUrl": "https://www.mongodb.com/careers/job/?gh_jid=8401912",
+      "sourceUrl": "https://www.mongodb.com/careers/job/?gh_jid=8404811",
       "postedAt": "2026-12-22T09:28:14-05:00",
       "tags": [
         "Claude Code",
         "Python",
         "Node.js",
+        "AWS",
+        "Azure",
         "Docker",
         "Cursor",
         "Copilot",
@@ -3334,19 +3336,19 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-opswat-4751785005",
+      "id": "gr-opswat-4751786005",
       "company": "OPSWAT",
       "position": "Senior AI Engineer, Marketing",
-      "location": "AMER - Remote",
+      "location": "EMEA",
       "locations": [
-        "AMER - Remote"
+        "EMEA"
       ],
-      "remote": true,
+      "remote": false,
       "salary": "",
       "description": "OPSWAT , a global leader in IT, OT , and ICS critical infrastructure cybersecurity, delivers an end-to-end platform that gives public and private sector organizations and enterprises the critical advantage needed to protect their complex networks, secure their devices, and ensure compliance. Over...",
-      "applyUrl": "https://www.opswat.com/jobs/4751785005?gh_jid=4751785005",
+      "applyUrl": "https://www.opswat.com/jobs/4751786005?gh_jid=4751786005",
       "source": "Greenhouse",
-      "sourceUrl": "https://www.opswat.com/jobs/4751785005?gh_jid=4751785005",
+      "sourceUrl": "https://www.opswat.com/jobs/4751786005?gh_jid=4751786005",
       "postedAt": "2026-12-22T08:32:26-05:00",
       "tags": [
         "Claude Code",
@@ -6511,19 +6513,19 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-axon-7981676003",
+      "id": "gr-axon-7902820003",
       "company": "Axon",
       "position": "Senior FPGA & Firmware Engineer - SDR",
-      "location": "Scottsdale, Arizona, United States",
+      "location": "Boston, Massachusetts, United States",
       "locations": [
-        "Scottsdale, Arizona, United States"
+        "Boston, Massachusetts, United States"
       ],
       "remote": false,
       "salary": "",
       "description": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues with our ecosystem of devices and cloud software. Like our products, we work better together. We connect with candor and care, seeking out...",
-      "applyUrl": "https://job-boards.greenhouse.io/axon/jobs/7981676003",
+      "applyUrl": "https://job-boards.greenhouse.io/axon/jobs/7902820003",
       "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/axon/jobs/7981676003",
+      "sourceUrl": "https://job-boards.greenhouse.io/axon/jobs/7902820003",
       "postedAt": "2026-12-17T10:42:43-05:00",
       "tags": [
         "Claude Code",
@@ -6653,19 +6655,19 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-axon-8222715003",
+      "id": "gr-axon-8009627003",
       "company": "Axon",
       "position": "Staff Site Reliability Engineer",
-      "location": "Atlanta, Georgia, United States",
+      "location": "Seattle, Washington, United States",
       "locations": [
-        "Atlanta, Georgia, United States"
+        "Seattle, Washington, United States"
       ],
       "remote": false,
       "salary": "",
       "description": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues with our ecosystem of devices and cloud software. Like our products, we work better together. We connect with candor and care, seeking out...",
-      "applyUrl": "https://job-boards.greenhouse.io/axon/jobs/8222715003",
+      "applyUrl": "https://job-boards.greenhouse.io/axon/jobs/8009627003",
       "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/axon/jobs/8222715003",
+      "sourceUrl": "https://job-boards.greenhouse.io/axon/jobs/8009627003",
       "postedAt": "2026-12-17T10:42:43-05:00",
       "tags": [
         "Claude Code",
@@ -6960,31 +6962,24 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-bybit-5015081101",
+      "id": "gr-bybit-4908928101",
       "company": "Bybit",
       "position": "Principal Backend Development Engineer",
-      "location": "Abu Dhabi, UAE · Kuala Lumpur, Malaysia",
+      "location": "Kuala Lumpur, Malaysia",
       "locations": [
-        "Abu Dhabi, UAE",
         "Kuala Lumpur, Malaysia"
       ],
       "remote": false,
       "salary": "",
       "description": "About Us Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more than 200 countries and regions. Powered by world-class technology and a user-first mindset, Bybit delivers a seamless ecosystem...",
-      "applyUrl": "https://job-boards.eu.greenhouse.io/bybit/jobs/5015081101",
+      "applyUrl": "https://job-boards.eu.greenhouse.io/bybit/jobs/4908928101",
       "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.eu.greenhouse.io/bybit/jobs/5015081101",
+      "sourceUrl": "https://job-boards.eu.greenhouse.io/bybit/jobs/4908928101",
       "postedAt": "2026-12-17T01:36:14-05:00",
       "tags": [
         "Claude Code",
-        "Go",
-        "Firebase",
-        "Kubernetes",
         "Cursor",
-        "Copilot",
-        "Java",
-        "Redis",
-        "MySQL"
+        "Java"
       ],
       "companyIcon": ""
     },
@@ -8753,7 +8748,7 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-toast-8038744",
+      "id": "gr-toast-8333416",
       "company": "Toast",
       "position": "Android Software Engineer",
       "location": "Dublin, Ireland",
@@ -8763,9 +8758,9 @@
       "remote": false,
       "salary": "",
       "description": "Toast creates technology to help restaurants and local businesses succeed in a digital world, helping business owners operate, increase sales, engage customers, and keep employees happy. Are you interested in using the latest technology to help our customers build amazing relationships with their...",
-      "applyUrl": "https://careers.toasttab.com/jobs?gh_jid=8038744",
+      "applyUrl": "https://careers.toasttab.com/jobs?gh_jid=8333416",
       "source": "Greenhouse",
-      "sourceUrl": "https://careers.toasttab.com/jobs?gh_jid=8038744",
+      "sourceUrl": "https://careers.toasttab.com/jobs?gh_jid=8333416",
       "postedAt": "2026-12-15T16:03:41-05:00",
       "tags": [
         "Claude Code",
@@ -8954,32 +8949,6 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-toast-8191597",
-      "company": "Toast",
-      "position": "Senior Software Engineer, Release Engineering",
-      "location": "Remote, US",
-      "locations": [
-        "Remote, US"
-      ],
-      "remote": true,
-      "salary": "",
-      "description": "Toast creates technology to help restaurants and local businesses succeed in a digital world, helping business owners operate, increase sales, engage customers, and keep employees happy. The mission of the Release Engineering team is “to empower Toasters to build and deploy software with speed,...",
-      "applyUrl": "https://careers.toasttab.com/jobs?gh_jid=8191597",
-      "source": "Greenhouse",
-      "sourceUrl": "https://careers.toasttab.com/jobs?gh_jid=8191597",
-      "postedAt": "2026-12-15T16:03:41-05:00",
-      "tags": [
-        "Claude Code",
-        "TypeScript",
-        "Go",
-        "PostgreSQL",
-        "AWS",
-        "Kotlin",
-        "Java"
-      ],
-      "companyIcon": ""
-    },
-    {
       "id": "gr-toast-8190711",
       "company": "Toast",
       "position": "Senior Software Engineer-Timekeeping",
@@ -9002,6 +8971,31 @@
         "Java",
         "Tailwind",
         "GraphQL"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-toast-8368738",
+      "company": "Toast",
+      "position": "Staff Machine Learning Engineer - Vision AI",
+      "location": "Remote, US",
+      "locations": [
+        "Remote, US"
+      ],
+      "remote": true,
+      "salary": "",
+      "description": "Toast creates technology to help restaurants and local businesses succeed in a digital world, helping business owners operate, increase sales, engage customers, and keep employees happy. Toast powers restaurants of every size, from neighborhood favorites to the largest multi-unit brands in the...",
+      "applyUrl": "https://careers.toasttab.com/jobs?gh_jid=8368738",
+      "source": "Greenhouse",
+      "sourceUrl": "https://careers.toasttab.com/jobs?gh_jid=8368738",
+      "postedAt": "2026-12-15T16:03:41-05:00",
+      "tags": [
+        "Claude Code",
+        "Python",
+        "Go",
+        "Cursor",
+        "Kotlin",
+        "Java"
       ],
       "companyIcon": ""
     },
@@ -11981,27 +11975,6 @@
       "companyIcon": "https://www.anthropic.com/favicon.ico"
     },
     {
-      "id": "anth-5486776008",
-      "company": "Anthropic",
-      "position": "Applied AI Architect, Beneficial Deployment",
-      "location": "Bangalore, India",
-      "locations": [
-        "Bangalore, India"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "We're looking for an Applied AI Architect to join Beneficial Deployments in India. You'll be the technical lead for nonprofits, research organizations and public institutions across education, health and economic mobility. You'll run discovery with partners, build alongside their teams, support a...",
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5486776008",
-      "source": "Anthropic",
-      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5486776008",
-      "postedAt": "2026-12-10T15:06:58-05:00",
-      "tags": [
-        "Claude Code",
-        "Anthropic"
-      ],
-      "companyIcon": "https://www.anthropic.com/favicon.ico"
-    },
-    {
       "id": "anth-5486780008",
       "company": "Anthropic",
       "position": "Applied AI Architect, Beneficial Deployment",
@@ -12015,6 +11988,27 @@
       "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5486780008",
       "source": "Anthropic",
       "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5486780008",
+      "postedAt": "2026-12-10T15:06:58-05:00",
+      "tags": [
+        "Claude Code",
+        "Anthropic"
+      ],
+      "companyIcon": "https://www.anthropic.com/favicon.ico"
+    },
+    {
+      "id": "anth-5486776008",
+      "company": "Anthropic",
+      "position": "Applied AI Architect, Beneficial Deployment",
+      "location": "Bangalore, India",
+      "locations": [
+        "Bangalore, India"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "We're looking for an Applied AI Architect to join Beneficial Deployments in India. You'll be the technical lead for nonprofits, research organizations and public institutions across education, health and economic mobility. You'll run discovery with partners, build alongside their teams, support a...",
+      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5486776008",
+      "source": "Anthropic",
+      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5486776008",
       "postedAt": "2026-12-10T15:06:58-05:00",
       "tags": [
         "Claude Code",
@@ -18071,19 +18065,19 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-affirm-7829429003",
+      "id": "gr-affirm-7829427003",
       "company": "Affirm",
       "position": "Staff Software Engineer, Mobile (App Infrastructure)",
-      "location": "Remote Canada",
+      "location": "Remote US",
       "locations": [
-        "Remote Canada"
+        "Remote US"
       ],
       "remote": true,
-      "salary": "$181,000 - $241,000",
+      "salary": "$230,000 - $290,000",
       "description": "At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. App Infrastructure is the team behind Affirm's shared mobile app infrastructure — the platform every other mobile...",
-      "applyUrl": "https://job-boards.greenhouse.io/affirm/jobs/7829429003",
+      "applyUrl": "https://job-boards.greenhouse.io/affirm/jobs/7829427003",
       "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/affirm/jobs/7829429003",
+      "sourceUrl": "https://job-boards.greenhouse.io/affirm/jobs/7829427003",
       "postedAt": "2026-12-01T14:26:48-05:00",
       "tags": [
         "Claude Code",
@@ -31266,19 +31260,19 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-babylist-5678188004",
+      "id": "gr-babylist-6103791004",
       "company": "Babylist",
       "position": "Staff Software Engineer",
-      "location": "Canada",
+      "location": "United States",
       "locations": [
-        "Canada"
+        "United States"
       ],
       "remote": false,
       "salary": "",
       "description": "What The Role Is As a Staff Engineer at Babylist, you own some of our hardest domains and decide where they go. Millions of families depend on what we build. Agents write most of the code now. So the hard part is yours: what to build, how it should work and whether what shipped was right. You're...",
-      "applyUrl": "https://job-boards.greenhouse.io/babylist/jobs/5678188004",
+      "applyUrl": "https://job-boards.greenhouse.io/babylist/jobs/6103791004",
       "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/babylist/jobs/5678188004",
+      "sourceUrl": "https://job-boards.greenhouse.io/babylist/jobs/6103791004",
       "postedAt": "2026-09-03T17:15:06-04:00",
       "tags": [
         "Claude Code",
